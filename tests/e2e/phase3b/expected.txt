@@ -1,0 +1,3 @@
+sum=28 scaled=66
+dyn_base=100 dyn_sub=202 static=100
+clone_tag=202 bump=12

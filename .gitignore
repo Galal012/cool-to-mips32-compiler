@@ -1,0 +1,20 @@
+# Build outputs
+build/
+coolc
+*.o
+
+# Generated Flex / Bison files
+lexer.cpp
+parser.cpp
+parser.hpp
+
+# Generated IR, MIPS assembly, and AST dumps
+*.ll
+*.raw.s
+*.s
+*.ast
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
